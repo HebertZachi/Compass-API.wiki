@@ -26,10 +26,10 @@ Para fazer isso, use o seguinte comando no seu terminal:
 
 ### Iniciar o Servidor 
     npm start
-
-<br>
  
 Agora que o ambiente está funcionando é possível enviar requisições ao servidor através do [Insomnia](https://insomnia.rest/download) ou [Postman](https://www.postman.com/)
+
+<br>
 
 # HTTP Request
 
