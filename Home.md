@@ -27,6 +27,7 @@ Para fazer isso, use o seguinte comando no seu terminal:
     npm start
 
 </br>
+> 
 Agora que o ambiente está funcionando é possível enviar requisições ao servidor através do [Insomnia](https://insomnia.rest/download) ou [Postman](https://www.postman.com/)
 
 # HTTP Request
@@ -35,7 +36,6 @@ Para enviar requisições através de rotas como GET, POST, PATCH ou DELETE, dev
 ### Rota
     http://localhost:3000/api/v1/users/
 
-</br>
 No caso das requisições POST e DELETE deve se passar o parametro ID no final
 
 ### Parametro id = 1
