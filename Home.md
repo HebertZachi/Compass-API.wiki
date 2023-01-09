@@ -41,6 +41,6 @@ No caso das requisições POST e DELETE deve se passar o parametro ID no final
 ### Parametro id = 1
     http://localhost:3000/api/v1/users/1
 
-</br>
+<br>
 Com isso você será capaz de utilizar todas os métodos HTTP para manipular o banco de dados
 
