@@ -54,7 +54,7 @@ O Schema definido para criar um novo objeto no banco de dados `MongoDB` deve seg
     {
      "name": "Hebert",
      "age": 23,
-     "work": "Desenvolvedor"
+     "work": "Desenvolvedor Full Stack"
     }
 
 Se você estiver usando a versão mais antiga da API, precisará criar uma chave para o ID.
