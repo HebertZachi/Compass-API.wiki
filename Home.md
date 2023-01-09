@@ -1,27 +1,46 @@
 # Starting
 
-Para ter acesso ao projeto você deve clonar esse repositório em seu computador e abrir em um editor de código-fonte de sua preferencia. Nesse exemplo será utilizado o [Vscode](https://code.visualstudio.com/).
+Para acessar o projeto, você deve clonar este repositório em seu computador e abri-lo em um editor de código-fonte de sua preferência. Neste exemplo, será usado o [Vscode](https://code.visualstudio.com/).
 
 ### Clone
     sudo git clone https://github.com/HebertZachi/Compass-API.git
 
-## Pré-Requisitos
-Após abrir o arquivo em seu editor de código-fonte será necessário instalar as dependencias do projeto que estão listadas no package.json através do terminal
+# Pré-Requisitos
 
-Para isso você precisa ter instalado o [node.js](https://nodejs.org/en/) em seu computador 
+Após abrir o arquivo em seu editor de código-fonte, você precisará instalar as dependências do projeto que estão listadas em package.json através do terminal.
 
-Por padrão o node.js instala o NPM como gerenciador de pacotes para que seja possivel instalar e importar pacotes dentro do seu código-fonte
+Para isso, você precisa ter [node.js](https://nodejs.org/en/) instalado em seu computador.
 
-Nesse caso o gerenciador de pacotes que será utilizado é o NPM, caso você esteja utilizando outro gerenciador de pacotes como o **YARN**  procure na documentação o comando equivalente a essa operação.
+Por padrão, o node.js instala o NPM como gerenciador de pacotes para que seja possível instalar e importar pacotes dentro do seu código-fonte.
+
+Neste caso, o gerenciador de pacotes que será utilizado é o NPM, caso esteja utilizando outro gerenciador de pacotes como o `yarn`, procure na documentação o comando equivalente a esta operação.
 
 ### Instalação
     sudo npm install
 
-Agora que todas as dependencias foram instaladas é possivel iniciar o código através do node. No entando, como esse é um ambiente de desenvolvimento é recomendado utilizar o nodemon que possibilita atualizar o código em tempo real o que faz com que qualquer alteração surta efeito imediato. Existe um script para iniciar o arquivo pricipal do código-fonte através do nodemon no package.json 
+</br>
+Agora que todas as dependências foram instaladas é possível iniciar o código através do node. Porém, por se tratar de um ambiente de desenvolvimento, recomenda-se a utilização do nodemon, que possibilita a atualização do código em tempo real, o que faz com que qualquer alteração tenha efeito imediato. Existe um script para iniciar o arquivo de código-fonte principal por meio do nodemon em `package.json`.
 
-Para isso use o seguinte comando em seu terminal:
+Para fazer isso, use o seguinte comando no seu terminal:
 
-### Run Server 
+### Iniciar o Servidor 
     npm start
 
-Agora que o ambiente está funcionando é possivel enviar requisições ao servidor através do [Insomnia](https://insomnia.rest/download) ou [Postman](https://www.postman.com/)
+</br>
+Agora que o ambiente está funcionando é possível enviar requisições ao servidor através do [Insomnia](https://insomnia.rest/download) ou [Postman](https://www.postman.com/)
+
+# HTTP Request
+
+Para enviar requisições através de rotas como GET, POST, PATCH ou DELETE, deve-se utilizar a seguinte url:
+### Rota
+    http://localhost:3000/api/v1/users/
+
+</br>
+No caso das requisições POST e DELETE deve se passar o parametro ID no final
+
+### Parametro id = 1
+    http://localhost:3000/api/v1/users/1
+
+</br>
+Com isso você será capaz de utilizar todas os métodos HTTP para manipular o banco de dados
+
