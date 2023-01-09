@@ -53,7 +53,7 @@ O Schema definido para criar um novo objeto no banco de dados `MongoDB` deve seg
 
     {
      "name": "Hebert",
-     "age": 30,
+     "age": 23,
      "work": "Desenvolvedor"
     }
 
