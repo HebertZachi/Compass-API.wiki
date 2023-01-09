@@ -19,6 +19,7 @@ Neste caso, o gerenciador de pacotes que será utilizado é o NPM, caso esteja u
     sudo npm install
 
 </br>
+
 Agora que todas as dependências foram instaladas é possível iniciar o código através do node. Porém, por se tratar de um ambiente de desenvolvimento, recomenda-se a utilização do nodemon, que possibilita a atualização do código em tempo real, o que faz com que qualquer alteração tenha efeito imediato. Existe um script para iniciar o arquivo de código-fonte principal por meio do nodemon em `package.json`.
 
 Para fazer isso, use o seguinte comando no seu terminal:
@@ -27,20 +28,38 @@ Para fazer isso, use o seguinte comando no seu terminal:
     npm start
 
 </br>
-> 
+ 
 Agora que o ambiente está funcionando é possível enviar requisições ao servidor através do [Insomnia](https://insomnia.rest/download) ou [Postman](https://www.postman.com/)
+
+<br>
 
 # HTTP Request
 
 Para enviar requisições através de rotas como GET, POST, PATCH ou DELETE, deve-se utilizar a seguinte url:
+
 ### Rota
     http://localhost:3000/api/v1/users/
 
-No caso das requisições POST e DELETE deve se passar o parametro ID no final
+No caso de solicitações POST e DELETE, o parâmetro ID deve ser passado no final.
 
-### Parametro id = 1
+### Parametro id 1
     http://localhost:3000/api/v1/users/1
 
 <br>
-Com isso você será capaz de utilizar todas os métodos HTTP para manipular o banco de dados
+Com isso você poderá usar todos os métodos HTTP para manipular o banco de dados.
 
+<br>
+
+# Modelo JSON
+
+O Schema definido para criar um novo objeto no banco de dados `MongoDB` deve seguir o seguinte modelo:
+
+    {
+     "name": "Hebert",
+     "age": 30,
+     "work": "Desenvolvedor"
+    }
+
+<br>
+
+Se você estiver usando a versão mais antiga da API, precisará criar uma chave para o ID.
